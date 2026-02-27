@@ -1,0 +1,20 @@
+{
+  "name": "wechat-mini-game",
+  "version": "1.0.0",
+  "description": "LayaAir 微信小游戏项目",
+  "main": "bin/js/GameConfig.js",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch"
+  },
+  "keywords": [
+    "layaair",
+    "wechat",
+    "minigame"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "compilerOptions": {
+    "module": "es6",
+    "target": "ES2020",
+    "moduleResolution": "node",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "outDir": "bin/js",
+    "rootDir": "src",
+    "baseUrl": ".",
+    "paths": {
+      "*": ["engine/*"]
+    },
+    "types": [
+      "laya"
+    ],
+    "typeRoots": [
+      "engine"
+    ]
+  },
+  "include": [
+    "src/**/*.ts"
+  ],
+  "exclude": [
+    "node_modules"
+  ]
+}
